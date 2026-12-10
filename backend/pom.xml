@@ -117,5 +117,9 @@
             </plugin>
         </plugins>
     </build>
-
+    <properties>
+        <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
+        <sonar.login>sqp_e793fa535239136cefab176126d23159e202011</sonar.login>
+        <sonar.projectKey>DevOps-AppGestionDesProjets</sonar.projectKey>
+    </properties>
 </project>
